@@ -1,0 +1,12 @@
+----- Open Source Story (31 Mar 2026) -----
+
+I am varun.
+
+Every day, I depend on Git to get things done.
+But I often think about easy access to any information.
+
+If I could, I would build an operating system that can run any platform softwares.
+
+I believe in sharing because yes, sharing code is very important for collabration.
+
+Open source is not just code — it is people helping people.

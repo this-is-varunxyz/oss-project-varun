@@ -1,0 +1,500 @@
+Mar 28 15:35:34 archlinux kernel: wlp0s20f0u1: associated
+Mar 28 15:35:34 archlinux wpa_supplicant[569]: wlp0s20f0u1: Associated with 92:7b:60:79:89:d0
+Mar 28 15:35:34 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Mar 28 15:35:34 archlinux NetworkManager[515]: <info>  [1774692334.5688] device (wlp0s20f0u1): supplicant interface state: associating -> associated
+Mar 28 15:35:34 archlinux NetworkManager[515]: <info>  [1774692334.5889] device (wlp0s20f0u1): supplicant interface state: associated -> 4way_handshake
+Mar 28 15:35:34 archlinux wpa_supplicant[569]: wlp0s20f0u1: WPA: Key negotiation completed with 92:7b:60:79:89:d0 [PTK=CCMP GTK=CCMP]
+Mar 28 15:35:34 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-CONNECTED - Connection to 92:7b:60:79:89:d0 completed [id=0 id_str=]
+Mar 28 15:35:34 archlinux NetworkManager[515]: <info>  [1774692334.6263] device (wlp0s20f0u1): supplicant interface state: 4way_handshake -> completed
+Mar 28 15:35:34 archlinux NetworkManager[515]: <info>  [1774692334.6264] device (wlp0s20f0u1): Activation: (wifi) Stage 2 of 5 (Device Configure) successful. Connected to wireless network "xyz"
+Mar 28 15:35:34 archlinux NetworkManager[515]: <info>  [1774692334.6266] device (wlp0s20f0u1): state change: config -> ip-config (reason 'none', managed-type: 'full')
+Mar 28 15:35:34 archlinux NetworkManager[515]: <info>  [1774692334.6273] dhcp4 (wlp0s20f0u1): activation: beginning transaction (timeout in 45 seconds)
+Mar 28 15:35:34 archlinux NetworkManager[515]: <info>  [1774692334.7327] dhcp4 (wlp0s20f0u1): state changed new lease, address=10.226.240.226, acd pending
+Mar 28 15:35:34 archlinux NetworkManager[515]: <info>  [1774692334.8539] dhcp4 (wlp0s20f0u1): state changed new lease, address=10.226.240.226
+Mar 28 15:35:34 archlinux NetworkManager[515]: <info>  [1774692334.8690] device (wlp0s20f0u1): state change: ip-config -> ip-check (reason 'none', managed-type: 'full')
+Mar 28 15:35:34 archlinux NetworkManager[515]: <info>  [1774692334.8714] device (wlp0s20f0u1): state change: ip-check -> secondaries (reason 'none', managed-type: 'full')
+Mar 28 15:35:34 archlinux NetworkManager[515]: <info>  [1774692334.8717] device (wlp0s20f0u1): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+Mar 28 15:35:34 archlinux NetworkManager[515]: <info>  [1774692334.8725] device (wlp0s20f0u1): Activation: successful, device activated.
+Mar 28 15:35:35 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-SIGNAL-CHANGE above=1 signal=-50 noise=9999 txrate=1000
+Mar 28 15:35:36 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-SIGNAL-CHANGE above=1 signal=-36 noise=9999 txrate=39000
+Mar 28 15:35:37 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-SIGNAL-CHANGE above=1 signal=-36 noise=9999 txrate=39000
+Mar 28 15:35:37 archlinux NetworkManager[515]: <info>  [1774692337.8122] policy: set 'xyz 3' (wlp0s20f0u1) as default for IPv6 routing and DNS
+Mar 28 15:35:38 archlinux kernel: wlp0s20f0u1: deauthenticating from 92:7b:60:79:89:d0 by local choice (Reason: 3=DEAUTH_LEAVING)
+Mar 28 15:35:38 archlinux systemd[1]: Starting Load/Save RF Kill Switch Status...
+Mar 28 15:35:38 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-DISCONNECTED bssid=92:7b:60:79:89:d0 reason=3 locally_generated=1
+Mar 28 15:35:38 archlinux wpa_supplicant[569]: wlp0s20f0u1: Added BSSID 92:7b:60:79:89:d0 into ignore list, ignoring for 10 seconds
+Mar 28 15:35:38 archlinux NetworkManager[515]: <info>  [1774692338.3457] manager: rfkill: Wi-Fi hardware radio set disabled
+Mar 28 15:35:38 archlinux NetworkManager[515]: <info>  [1774692338.3458] device (wlp0s20f0u1): state change: activated -> unavailable (reason 'none', managed-type: 'full')
+Mar 28 15:35:38 archlinux wpa_supplicant[569]: rfkill: WLAN soft blocked
+Mar 28 15:35:38 archlinux NetworkManager[515]: <info>  [1774692338.3546] dhcp4 (wlp0s20f0u1): canceled DHCP transaction
+Mar 28 15:35:38 archlinux NetworkManager[515]: <info>  [1774692338.3546] dhcp4 (wlp0s20f0u1): activation: beginning transaction (timeout in 45 seconds)
+Mar 28 15:35:38 archlinux NetworkManager[515]: <info>  [1774692338.3547] dhcp4 (wlp0s20f0u1): state changed no lease
+Mar 28 15:35:38 archlinux wpa_supplicant[569]: wlp0s20f0u1: PMKSA-CACHE-REMOVED 92:7b:60:79:89:d0 0
+Mar 28 15:35:38 archlinux systemd[1]: Started Load/Save RF Kill Switch Status.
+Mar 28 15:35:38 archlinux NetworkManager[515]: <info>  [1774692338.3879] device (wlp0s20f0u1): set-hw-addr: set MAC address to 2A:43:4A:05:13:6E (scanning)
+Mar 28 15:35:38 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-DSCP-POLICY clear_all
+Mar 28 15:35:38 archlinux NetworkManager[515]: <info>  [1774692338.3927] audit: op="radio-control" arg="wireless-enabled:off" pid=107288 uid=1000 result="success"
+Mar 28 15:35:38 archlinux NetworkManager[515]: <info>  [1774692338.3947] manager: rfkill: Wi-Fi now disabled by radio killswitch
+Mar 28 15:35:38 archlinux wpa_supplicant[569]: wlp0s20f0u1: Removed BSSID 92:7b:60:79:89:d0 from ignore list (clear)
+Mar 28 15:35:38 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-DSCP-POLICY clear_all
+Mar 28 15:35:38 archlinux wpa_supplicant[569]: nl80211: deinit ifname=wlp0s20f0u1 disabled_11b_rates=0
+Mar 28 15:35:39 archlinux sudo[107334]:    varun : a password is required ; TTY=pts/0 ; PWD=/home/varun/Work/App/Gsoctask/Paintroid-Flutter ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 15:35:43 archlinux systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Mar 28 15:35:43 archlinux systemd[1]: systemd-rfkill.service: Deactivated successfully.
+Mar 28 15:36:33 archlinux sudo[107757]:    varun : a password is required ; TTY=pts/0 ; PWD=/home/varun/Work/App/Gsoctask/Paintroid-Flutter ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 15:36:35 archlinux systemd-timesyncd[379]: Timed out waiting for reply from 143.110.241.116:123 (0.arch.pool.ntp.org).
+Mar 28 15:36:38 archlinux systemd-timesyncd[379]: Contacted time server 139.59.15.185:123 (0.arch.pool.ntp.org).
+Mar 28 15:36:39 archlinux rtkit-daemon[805]: Successfully made thread 107880 of process 103668 owned by '1000' RT at priority 10.
+Mar 28 15:38:23 archlinux sudo[108187]:    varun : a password is required ; TTY=pts/0 ; PWD=/home/varun/Work/App/Gsoctask/Paintroid-Flutter ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 15:39:37 archlinux sudo[109277]:    varun : a password is required ; TTY=pts/0 ; PWD=/home/varun/Work/App/Gsoctask/Paintroid-Flutter ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 15:42:42 archlinux sudo[114181]:    varun : a password is required ; TTY=pts/0 ; PWD=/home/varun/Work/App/Gsoctask/Paintroid-Flutter ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 15:43:01 archlinux sudo[114335]:    varun : a password is required ; TTY=pts/0 ; PWD=/home/varun/Work/App/Gsoctask/Paintroid-Flutter ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 15:43:08 archlinux sudo[114485]:    varun : a password is required ; TTY=pts/0 ; PWD=/home/varun/Work/App/Gsoctask/Paintroid-Flutter ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 15:43:26 archlinux sudo[114616]:    varun : a password is required ; TTY=pts/0 ; PWD=/home/varun/Work/App/Gsoctask/Paintroid-Flutter ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 15:44:13 archlinux systemd[1]: Starting Hostname Service...
+Mar 28 15:44:14 archlinux systemd[1]: Started Hostname Service.
+Mar 28 15:44:41 archlinux sudo[115704]:    varun : a password is required ; TTY=pts/0 ; PWD=/home/varun/Work/App/Gsoctask/Paintroid-Flutter ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 15:44:44 archlinux systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Mar 28 15:46:32 archlinux sudo[116206]:    varun : a password is required ; TTY=pts/0 ; PWD=/home/varun/Work/App/Gsoctask/Paintroid-Flutter ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 15:51:51 archlinux systemd[1]: Starting Hostname Service...
+Mar 28 15:51:51 archlinux systemd[1]: Started Hostname Service.
+Mar 28 15:52:27 archlinux systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Mar 28 15:53:56 archlinux kernel: perf: interrupt took too long (5003 > 4987), lowering kernel.perf_event_max_sample_rate to 39000
+Mar 28 15:57:12 archlinux qs[118213]: PAM _pam_init_handlers: no default config other
+Mar 28 16:00:16 archlinux qs[118423]: PAM _pam_init_handlers: no default config other
+Mar 28 16:03:34 archlinux qs[118718]: PAM _pam_init_handlers: no default config other
+Mar 28 16:05:34 archlinux NetworkManager[515]: <info>  [1774694134.0364] dhcp4 (enp0s20f0u3): state changed new lease, address=10.71.51.42
+Mar 28 16:05:34 archlinux systemd[1]: Starting Network Manager Script Dispatcher Service...
+Mar 28 16:05:34 archlinux systemd[1]: Started Network Manager Script Dispatcher Service.
+Mar 28 16:05:44 archlinux systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Mar 28 16:06:38 archlinux qs[118877]: PAM _pam_init_handlers: no default config other
+Mar 28 16:09:42 archlinux qs[119031]: PAM _pam_init_handlers: no default config other
+Mar 28 16:12:47 archlinux qs[119295]: PAM _pam_init_handlers: no default config other
+Mar 28 16:19:04 archlinux qs[120134]: PAM _pam_init_handlers: no default config other
+Mar 28 16:22:09 archlinux qs[120279]: PAM _pam_init_handlers: no default config other
+Mar 28 16:28:49 archlinux kernel: usb 1-3: USB disconnect, device number 31
+Mar 28 16:28:49 archlinux kernel: rndis_host 1-3:1.0 enp0s20f0u3: unregister 'rndis_host' usb-0000:00:14.0-3, RNDIS device
+Mar 28 16:28:49 archlinux NetworkManager[515]: <info>  [1774695529.9308] device (enp0s20f0u3): state change: activated -> unmanaged (reason 'unmanaged-link-not-init', managed-type: 'removed')
+Mar 28 16:28:49 archlinux NetworkManager[515]: <info>  [1774695529.9310] dhcp4 (enp0s20f0u3): canceled DHCP transaction
+Mar 28 16:28:49 archlinux NetworkManager[515]: <info>  [1774695529.9310] dhcp4 (enp0s20f0u3): activation: beginning transaction (timeout in 45 seconds)
+Mar 28 16:28:49 archlinux NetworkManager[515]: <info>  [1774695529.9310] dhcp4 (enp0s20f0u3): state changed no lease
+Mar 28 16:28:49 archlinux NetworkManager[515]: <info>  [1774695529.9316] manager: NetworkManager state is now DISCONNECTED
+Mar 28 16:28:49 archlinux systemd[1]: Starting Network Manager Script Dispatcher Service...
+Mar 28 16:28:50 archlinux systemd[1]: Started Network Manager Script Dispatcher Service.
+Mar 28 16:28:50 archlinux sudo[120892]:    varun : a password is required ; TTY=pts/0 ; PWD=/home/varun/Work/App/Gsoctask/Paintroid-Flutter ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 16:29:00 archlinux systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Mar 28 16:35:41 archlinux kernel: usb 1-3: new high-speed USB device number 32 using xhci_hcd
+Mar 28 16:35:41 archlinux kernel: usb 1-3: New USB device found, idVendor=22d9, idProduct=2769, bcdDevice= 2.23
+Mar 28 16:35:41 archlinux kernel: usb 1-3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Mar 28 16:35:41 archlinux kernel: usb 1-3: Product: RMX3782
+Mar 28 16:35:41 archlinux kernel: usb 1-3: Manufacturer: realme
+Mar 28 16:35:41 archlinux kernel: usb 1-3: SerialNumber: 4T454LIZ4PCM6HPV
+Mar 28 16:35:41 archlinux mtp-probe[121660]: checking bus 1, device 32: "/sys/devices/pci0000:00/0000:00:14.0/usb1/1-3"
+Mar 28 16:35:41 archlinux mtp-probe[121660]: bus: 1, device: 32 was not an MTP device
+Mar 28 16:35:41 archlinux mtp-probe[121663]: checking bus 1, device 32: "/sys/devices/pci0000:00/0000:00:14.0/usb1/1-3"
+Mar 28 16:35:41 archlinux mtp-probe[121663]: bus: 1, device: 32 was not an MTP device
+Mar 28 16:35:41 archlinux qs[121664]: PAM _pam_init_handlers: no default config other
+Mar 28 16:35:50 archlinux kernel: usb 1-3: USB disconnect, device number 32
+Mar 28 16:35:51 archlinux kernel: usb 1-3: new high-speed USB device number 33 using xhci_hcd
+Mar 28 16:35:51 archlinux kernel: usb 1-3: New USB device found, idVendor=22d9, idProduct=2766, bcdDevice= 2.23
+Mar 28 16:35:51 archlinux kernel: usb 1-3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Mar 28 16:35:51 archlinux kernel: usb 1-3: Product: RMX3782
+Mar 28 16:35:51 archlinux kernel: usb 1-3: Manufacturer: realme
+Mar 28 16:35:51 archlinux kernel: usb 1-3: SerialNumber: 4T454LIZ4PCM6HPV
+Mar 28 16:35:51 archlinux kernel: rndis_host 1-3:1.0 usb0: register 'rndis_host' at usb-0000:00:14.0-3, RNDIS device, ca:62:a6:e9:93:e0
+Mar 28 16:35:51 archlinux NetworkManager[515]: <info>  [1774695951.8825] manager: (usb0): new Ethernet device (/org/freedesktop/NetworkManager/Devices/11)
+Mar 28 16:35:51 archlinux mtp-probe[121683]: checking bus 1, device 33: "/sys/devices/pci0000:00/0000:00:14.0/usb1/1-3"
+Mar 28 16:35:51 archlinux mtp-probe[121683]: bus: 1, device: 33 was not an MTP device
+Mar 28 16:35:51 archlinux kernel: rndis_host 1-3:1.0 enp0s20f0u3: renamed from usb0
+Mar 28 16:35:51 archlinux NetworkManager[515]: <info>  [1774695951.9013] device (usb0): interface index 11 renamed iface from 'usb0' to 'enp0s20f0u3'
+Mar 28 16:35:51 archlinux NetworkManager[515]: <info>  [1774695951.9111] device (enp0s20f0u3): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+Mar 28 16:35:51 archlinux NetworkManager[515]: <info>  [1774695951.9143] settings: (enp0s20f0u3): created default wired connection 'Wired connection 1'
+Mar 28 16:35:51 archlinux NetworkManager[515]: <info>  [1774695951.9148] device (enp0s20f0u3): carrier: link connected
+Mar 28 16:35:51 archlinux NetworkManager[515]: <info>  [1774695951.9163] device (enp0s20f0u3): state change: unavailable -> disconnected (reason 'carrier-changed', managed-type: 'full')
+Mar 28 16:35:51 archlinux NetworkManager[515]: <info>  [1774695951.9173] policy: auto-activating connection 'Wired connection 1' (226cca3e-c239-389d-a5be-a8b78b751387)
+Mar 28 16:35:51 archlinux NetworkManager[515]: <info>  [1774695951.9179] device (enp0s20f0u3): Activation: starting connection 'Wired connection 1' (226cca3e-c239-389d-a5be-a8b78b751387)
+Mar 28 16:35:51 archlinux NetworkManager[515]: <info>  [1774695951.9181] device (enp0s20f0u3): state change: disconnected -> prepare (reason 'none', managed-type: 'full')
+Mar 28 16:35:51 archlinux NetworkManager[515]: <info>  [1774695951.9184] manager: NetworkManager state is now CONNECTING
+Mar 28 16:35:51 archlinux NetworkManager[515]: <info>  [1774695951.9186] device (enp0s20f0u3): state change: prepare -> config (reason 'none', managed-type: 'full')
+Mar 28 16:35:51 archlinux NetworkManager[515]: <info>  [1774695951.9194] device (enp0s20f0u3): state change: config -> ip-config (reason 'none', managed-type: 'full')
+Mar 28 16:35:51 archlinux NetworkManager[515]: <info>  [1774695951.9200] dhcp4 (enp0s20f0u3): activation: beginning transaction (timeout in 45 seconds)
+Mar 28 16:35:51 archlinux mtp-probe[121695]: checking bus 1, device 33: "/sys/devices/pci0000:00/0000:00:14.0/usb1/1-3"
+Mar 28 16:35:51 archlinux mtp-probe[121695]: bus: 1, device: 33 was not an MTP device
+Mar 28 16:35:53 archlinux systemd[1]: Starting Network Manager Script Dispatcher Service...
+Mar 28 16:35:53 archlinux systemd[1]: Started Network Manager Script Dispatcher Service.
+Mar 28 16:35:54 archlinux NetworkManager[515]: <info>  [1774695954.3177] dhcp4 (enp0s20f0u3): state changed new lease, address=10.71.51.46, acd pending
+Mar 28 16:35:54 archlinux NetworkManager[515]: <info>  [1774695954.4443] dhcp4 (enp0s20f0u3): state changed new lease, address=10.71.51.46
+Mar 28 16:35:54 archlinux NetworkManager[515]: <info>  [1774695954.4481] policy: set 'Wired connection 1' (enp0s20f0u3) as default for IPv4 routing and DNS
+Mar 28 16:35:54 archlinux NetworkManager[515]: <info>  [1774695954.4581] device (enp0s20f0u3): state change: ip-config -> ip-check (reason 'none', managed-type: 'full')
+Mar 28 16:35:54 archlinux NetworkManager[515]: <info>  [1774695954.4609] device (enp0s20f0u3): state change: ip-check -> secondaries (reason 'none', managed-type: 'full')
+Mar 28 16:35:54 archlinux NetworkManager[515]: <info>  [1774695954.4611] device (enp0s20f0u3): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+Mar 28 16:35:54 archlinux NetworkManager[515]: <info>  [1774695954.4616] manager: NetworkManager state is now CONNECTED_SITE
+Mar 28 16:35:54 archlinux NetworkManager[515]: <info>  [1774695954.4620] device (enp0s20f0u3): Activation: successful, device activated.
+Mar 28 16:35:55 archlinux NetworkManager[515]: <info>  [1774695955.1103] manager: NetworkManager state is now CONNECTED_GLOBAL
+Mar 28 16:36:03 archlinux systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Mar 28 16:44:28 archlinux systemd[1]: Starting Hostname Service...
+Mar 28 16:44:28 archlinux systemd[1]: Started Hostname Service.
+Mar 28 16:44:58 archlinux systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Mar 28 16:45:07 archlinux systemd[1]: Starting Hostname Service...
+Mar 28 16:45:07 archlinux systemd[1]: Started Hostname Service.
+Mar 28 16:46:00 archlinux systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Mar 28 16:46:10 archlinux systemd-timesyncd[379]: Contacted time server 65.0.119.56:123 (0.arch.pool.ntp.org).
+Mar 28 16:58:44 archlinux systemd[618]: Started dolphin.
+Mar 28 16:58:46 archlinux systemd[618]: app-Hyprland-dolphin-d4543da7.scope: Consumed 1.006s CPU time, 109.5M memory peak.
+Mar 28 16:58:46 archlinux systemd[618]: Started firefox.
+Mar 28 17:05:53 archlinux NetworkManager[515]: <info>  [1774697753.3595] dhcp4 (enp0s20f0u3): state changed new lease, address=10.71.51.46
+Mar 28 17:05:53 archlinux systemd[1]: Starting Network Manager Script Dispatcher Service...
+Mar 28 17:05:53 archlinux systemd[1]: Started Network Manager Script Dispatcher Service.
+Mar 28 17:06:03 archlinux systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Mar 28 17:13:41 archlinux qs[127808]: PAM _pam_init_handlers: no default config other
+Mar 28 17:13:51 archlinux rtkit-daemon[805]: Successfully made thread 127916 of process 127033 owned by '1000' RT at priority 10.
+Mar 28 17:14:17 archlinux xdg-desktop-portal-gtk[786]: Backend call failed: Cannot invoke method; proxy is for the well-known name org.freedesktop.ScreenSaver without an owner, and proxy was constructed with the G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START flag
+Mar 28 17:14:22 archlinux systemd[618]: Started google-chrome-stable.
+Mar 28 17:14:22 archlinux systemd[618]: app-Hyprland-google\x2dchrome\x2dstable-18f42de4.scope: Consumed 394ms CPU time, 69.3M memory peak.
+Mar 28 17:15:16 archlinux systemd[618]: Started google-chrome-stable.
+Mar 28 17:15:16 archlinux systemd[618]: app-Hyprland-google\x2dchrome\x2dstable-55efc200.scope: Consumed 281ms CPU time, 66.5M memory peak.
+Mar 28 17:24:41 archlinux sudo[130793]:    varun : a password is required ; TTY=pts/0 ; PWD=/home/varun/Work/App/Gsoctask/Paintroid-Flutter ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 17:31:09 archlinux systemd[618]: app-com.google.Chrome-100989.scope: Consumed 6min 1.814s CPU time, 585.4M memory peak, 63M memory swap peak.
+Mar 28 17:31:09 archlinux systemd[618]: app-Hyprland-google\x2dchrome-fade7467.scope: Consumed 16min 38.364s CPU time, 2.9G memory peak, 284.8M memory swap peak.
+Mar 28 17:34:21 archlinux qs[131449]: PAM _pam_init_handlers: no default config other
+Mar 28 17:35:52 archlinux NetworkManager[515]: <info>  [1774699552.3590] dhcp4 (enp0s20f0u3): state changed new lease, address=10.71.51.46
+Mar 28 17:35:52 archlinux systemd[1]: Starting Network Manager Script Dispatcher Service...
+Mar 28 17:35:52 archlinux systemd[1]: Started Network Manager Script Dispatcher Service.
+Mar 28 17:36:02 archlinux systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Mar 28 17:40:53 archlinux qs[131878]: PAM _pam_init_handlers: no default config other
+Mar 28 17:42:12 archlinux systemd-logind[517]: Lid closed.
+Mar 28 17:42:12 archlinux systemd-logind[517]: Suspending...
+Mar 28 17:42:12 archlinux rtkit-daemon[805]: Demoting known real-time threads.
+Mar 28 17:42:12 archlinux NetworkManager[515]: <info>  [1774699932.3048] manager: sleep: sleep requested (sleeping: no  enabled: yes)
+Mar 28 17:42:12 archlinux rtkit-daemon[805]: Successfully demoted thread 107880 of process 103668.
+Mar 28 17:42:12 archlinux NetworkManager[515]: <info>  [1774699932.3052] device (wlp0s20f0u1): state change: unavailable -> unmanaged (reason 'unmanaged-nm-disabled', managed-type: 'full')
+Mar 28 17:42:12 archlinux rtkit-daemon[805]: Successfully demoted thread 103772 of process 103361.
+Mar 28 17:42:12 archlinux NetworkManager[515]: <info>  [1774699932.3066] device (wlp0s20f0u1): set-hw-addr: reset MAC address to 68:B9:D3:F7:4F:A8 (unmanage)
+Mar 28 17:42:12 archlinux rtkit-daemon[805]: Successfully demoted thread 104515 of process 102899.
+Mar 28 17:42:12 archlinux NetworkManager[515]: <info>  [1774699932.3088] manager: NetworkManager state is now DISABLED (ASLEEP)
+Mar 28 17:42:12 archlinux rtkit-daemon[805]: Successfully demoted thread 103223 of process 102899.
+Mar 28 17:42:12 archlinux NetworkManager[515]: <info>  [1774699932.3090] device (enp0s20f0u3): state change: activated -> deactivating (reason 'sleeping', managed-type: 'full')
+Mar 28 17:42:12 archlinux rtkit-daemon[805]: Successfully demoted thread 1419 of process 1417.
+Mar 28 17:42:12 archlinux rtkit-daemon[805]: Successfully demoted thread 1417 of process 1417.
+Mar 28 17:42:12 archlinux rtkit-daemon[805]: Successfully demoted thread 911 of process 762.
+Mar 28 17:42:12 archlinux rtkit-daemon[805]: Successfully demoted thread 823 of process 813.
+Mar 28 17:42:12 archlinux systemd[1]: Starting Network Manager Script Dispatcher Service...
+Mar 28 17:42:12 archlinux rtkit-daemon[805]: Successfully demoted thread 813 of process 813.
+Mar 28 17:42:12 archlinux rtkit-daemon[805]: Successfully demoted thread 817 of process 812.
+Mar 28 17:42:12 archlinux rtkit-daemon[805]: Successfully demoted thread 812 of process 812.
+Mar 28 17:42:12 archlinux rtkit-daemon[805]: Demoted 11 threads.
+Mar 28 17:42:12 archlinux systemd[1]: Started Network Manager Script Dispatcher Service.
+Mar 28 17:42:12 archlinux NetworkManager[515]: <info>  [1774699932.3427] device (enp0s20f0u3): state change: deactivating -> disconnected (reason 'sleeping', managed-type: 'full')
+Mar 28 17:42:12 archlinux NetworkManager[515]: <info>  [1774699932.3430] dhcp4 (enp0s20f0u3): canceled DHCP transaction
+Mar 28 17:42:12 archlinux NetworkManager[515]: <info>  [1774699932.3430] dhcp4 (enp0s20f0u3): activation: beginning transaction (timeout in 45 seconds)
+Mar 28 17:42:12 archlinux NetworkManager[515]: <info>  [1774699932.3430] dhcp4 (enp0s20f0u3): state changed no lease
+Mar 28 17:42:12 archlinux NetworkManager[515]: <info>  [1774699932.3697] device (enp0s20f0u3): state change: disconnected -> unmanaged (reason 'unmanaged-nm-disabled', managed-type: 'full')
+Mar 28 17:42:12 archlinux systemd[1]: Reached target Sleep.
+Mar 28 17:42:12 archlinux systemd[1]: Starting System Suspend...
+Mar 28 17:42:12 archlinux systemd[1]: session-2.scope: Unit now frozen-by-parent.
+Mar 28 17:42:12 archlinux systemd[1]: user@1000.service: Unit now frozen-by-parent.
+Mar 28 17:42:12 archlinux systemd[1]: user.slice: Unit now frozen.
+Mar 28 17:42:12 archlinux systemd[1]: user-1000.slice: Unit now frozen-by-parent.
+Mar 28 17:42:12 archlinux systemd-sleep[131962]: Successfully froze unit 'user.slice'.
+Mar 28 17:42:12 archlinux systemd-sleep[131962]: Performing sleep operation 'suspend'...
+Mar 28 17:42:12 archlinux kernel: PM: suspend entry (s2idle)
+Mar 28 17:42:12 archlinux kernel: Filesystems sync: 0.002 seconds
+Mar 28 19:40:30 archlinux kernel: Freezing user space processes
+Mar 28 19:40:30 archlinux systemd-logind[517]: Lid opened.
+Mar 28 19:40:30 archlinux kernel: Freezing user space processes completed (elapsed 0.001 seconds)
+Mar 28 19:40:30 archlinux kernel: OOM killer disabled.
+Mar 28 19:40:30 archlinux rtkit-daemon[805]: Resuming known real-time threads.
+Mar 28 19:40:30 archlinux systemd[1]: Starting Load/Save RF Kill Switch Status...
+Mar 28 19:40:30 archlinux kernel: Freezing remaining freezable tasks
+Mar 28 19:40:30 archlinux rtkit-daemon[805]: Successfully made thread 107880 of process 103668 owned by '1000' RT at priority 10.
+Mar 28 19:40:30 archlinux systemd-sleep[131962]: System returned from sleep operation 'suspend'.
+Mar 28 19:40:30 archlinux kernel: Freezing remaining freezable tasks completed (elapsed 0.001 seconds)
+Mar 28 19:40:30 archlinux rtkit-daemon[805]: Successfully made thread 103772 of process 103361 owned by '1000' RT at priority 10.
+Mar 28 19:40:30 archlinux systemd[1]: user.slice: Unit now thawed.
+Mar 28 19:40:30 archlinux kernel: printk: Suspending console(s) (use no_console_suspend to debug)
+Mar 28 19:40:30 archlinux rtkit-daemon[805]: Successfully made thread 104515 of process 102899 owned by '1000' RT at priority 10.
+Mar 28 19:40:30 archlinux systemd[1]: user-1000.slice: Unit now thawed.
+Mar 28 19:40:30 archlinux kernel: usb 1-1: disconnecting
+Mar 28 19:40:30 archlinux rtkit-daemon[805]: Successfully made thread 103223 of process 102899 owned by '1000' RT at priority 10.
+Mar 28 19:40:30 archlinux systemd[1]: user@1000.service: Unit now thawed.
+Mar 28 19:40:30 archlinux kernel: usb 1-1: Device still attached, trying to reset
+Mar 28 19:40:30 archlinux rtkit-daemon[805]: Successfully made thread 1419 of process 1417 owned by '1000' RT at priority 20.
+Mar 28 19:40:30 archlinux systemd[1]: session-2.scope: Unit now thawed.
+Mar 28 19:40:30 archlinux kernel: usb 1-1: reset high-speed USB device number 2 using xhci_hcd
+Mar 28 19:40:30 archlinux rtkit-daemon[805]: Successfully made thread 1417 of process 1417 owned by '1000' high priority at nice level -11.
+Mar 28 19:40:30 archlinux systemd-sleep[131962]: Successfully thawed unit 'user.slice'.
+Mar 28 19:40:30 archlinux kernel: ACPI: EC: interrupt blocked
+Mar 28 19:40:30 archlinux rtkit-daemon[805]: Successfully made thread 911 of process 762 owned by '1000' RT at priority 20.
+Mar 28 19:40:30 archlinux systemd[1]: systemd-suspend.service: Deactivated successfully.
+Mar 28 19:40:30 archlinux kernel: ACPI: EC: interrupt unblocked
+Mar 28 19:40:30 archlinux rtkit-daemon[805]: Successfully made thread 823 of process 813 owned by '1000' RT at priority 20.
+Mar 28 19:40:30 archlinux systemd[1]: Finished System Suspend.
+Mar 28 19:40:30 archlinux kernel: i915 0000:00:02.0: [drm] GT0: GuC firmware i915/adlp_guc_70.bin version 70.49.4
+Mar 28 19:40:30 archlinux rtkit-daemon[805]: Successfully made thread 813 of process 813 owned by '1000' high priority at nice level -11.
+Mar 28 19:40:30 archlinux systemd[1]: Stopped target Sleep.
+Mar 28 19:40:30 archlinux kernel: i915 0000:00:02.0: [drm] GT0: HuC firmware i915/tgl_huc.bin version 7.9.3
+Mar 28 19:40:30 archlinux rtkit-daemon[805]: Successfully made thread 817 of process 812 owned by '1000' RT at priority 20.
+Mar 28 19:40:30 archlinux systemd[1]: Reached target Suspend.
+Mar 28 19:40:30 archlinux kernel: i915 0000:00:02.0: [drm] GT0: HuC: authenticated for all workloads
+Mar 28 19:40:30 archlinux rtkit-daemon[805]: Successfully made thread 812 of process 812 owned by '1000' high priority at nice level -11.
+Mar 28 19:40:30 archlinux systemd-logind[517]: Operation 'suspend' finished.
+Mar 28 19:40:30 archlinux kernel: i915 0000:00:02.0: [drm] GT0: GUC: submission enabled
+Mar 28 19:40:30 archlinux rtkit-daemon[805]: Resumed scheduling 11 threads.
+Mar 28 19:40:30 archlinux systemd[1]: Stopped target Suspend.
+Mar 28 19:40:30 archlinux kernel: i915 0000:00:02.0: [drm] GT0: GUC: SLPC enabled
+Mar 28 19:40:30 archlinux NetworkManager[515]: <info>  [1774707030.3826] radio killswitch /sys/devices/pci0000:00/0000:00:14.0/usb1/1-1/1-1:1.0/ieee80211/phy4/rfkill7 disappeared
+Mar 28 19:40:30 archlinux kernel: i915 0000:00:02.0: [drm] GT0: GUC: RC enabled
+Mar 28 19:40:30 archlinux NetworkManager[515]: <info>  [1774707030.3829] manager: sleep: wake requested (sleeping: yes  enabled: yes)
+Mar 28 19:40:30 archlinux kernel: mei_hdcp 0000:00:16.0-b638ab7e-94e2-4ea2-a552-d1c54b627f04: bound 0000:00:02.0 (ops i915_hdcp_ops [i915])
+Mar 28 19:40:30 archlinux NetworkManager[515]: <info>  [1774707030.3830] manager: NetworkManager state is now DISCONNECTED
+Mar 28 19:40:30 archlinux kernel: OOM killer enabled.
+Mar 28 19:40:30 archlinux systemd[1]: Started Load/Save RF Kill Switch Status.
+Mar 28 19:40:30 archlinux kernel: Restarting tasks: Starting
+Mar 28 19:40:30 archlinux kernel: usb 1-3: USB disconnect, device number 33
+Mar 28 19:40:30 archlinux kernel: rndis_host 1-3:1.0 enp0s20f0u3: unregister 'rndis_host' usb-0000:00:14.0-3, RNDIS device
+Mar 28 19:40:30 archlinux kernel: mei_pxp 0000:00:16.0-fbf6fcf1-96cf-4e2e-a6a6-1bab8cbe36b1: bound 0000:00:02.0 (ops i915_pxp_tee_component_ops [i915])
+Mar 28 19:40:30 archlinux kernel: Restarting tasks: Done
+Mar 28 19:40:30 archlinux kernel: random: crng reseeded on system resumption
+Mar 28 19:40:30 archlinux kernel: PM: suspend exit
+Mar 28 19:40:30 archlinux kernel: usb 1-1: RTL8188FU rev B (SMIC) romver 0, 1T1R, TX queues 2, WiFi=1, BT=0, GPS=0, HI PA=0
+Mar 28 19:40:30 archlinux kernel: usb 1-1: RTL8188FU MAC: 68:b9:d3:f7:4f:a8
+Mar 28 19:40:30 archlinux kernel: usb 1-1: rtl8xxxu: Loading firmware rtlwifi/rtl8188fufw.bin
+Mar 28 19:40:30 archlinux kernel: usb 1-1: Firmware revision 4.0 (signature 0x88f1)
+Mar 28 19:40:31 archlinux NetworkManager[515]: <info>  [1774707031.3702] device (wlan0): driver supports Access Point (AP) mode
+Mar 28 19:40:31 archlinux NetworkManager[515]: <info>  [1774707031.3704] manager: (wlan0): new 802.11 Wi-Fi device (/org/freedesktop/NetworkManager/Devices/12)
+Mar 28 19:40:31 archlinux NetworkManager[515]: <info>  [1774707031.3722] rfkill8: found Wi-Fi radio killswitch (at /sys/devices/pci0000:00/0000:00:14.0/usb1/1-1/1-1:1.0/ieee80211/phy5/rfkill8) (driver rtl8xxxu)
+Mar 28 19:40:31 archlinux kernel: rtl8xxxu 1-1:1.0 wlp0s20f0u1: renamed from wlan0
+Mar 28 19:40:31 archlinux NetworkManager[515]: <info>  [1774707031.3788] device (wlan0): interface index 12 renamed iface from 'wlan0' to 'wlp0s20f0u1'
+Mar 28 19:40:31 archlinux NetworkManager[515]: <info>  [1774707031.3864] device (wlp0s20f0u1): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+Mar 28 19:40:31 archlinux NetworkManager[515]: <info>  [1774707031.3868] device (wlp0s20f0u1): set-hw-addr: set MAC address to 66:DA:66:2D:33:29 (scanning)
+Mar 28 19:40:31 archlinux qs[132070]: PAM _pam_init_handlers: no default config other
+Mar 28 19:40:33 archlinux systemd[618]: Started foot.
+Mar 28 19:40:33 archlinux systemd[1]: Starting Hostname Service...
+Mar 28 19:40:33 archlinux systemd[1]: Started Hostname Service.
+Mar 28 19:40:33 archlinux sudo[132148]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 19:40:34 archlinux sudo[132176]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 19:40:36 archlinux systemd[1]: systemd-rfkill.service: Deactivated successfully.
+Mar 28 19:40:37 archlinux systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Mar 28 19:40:42 archlinux sudo[132211]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 19:40:43 archlinux sudo[132238]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 19:40:51 archlinux sudo[132285]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 19:41:03 archlinux systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Mar 28 19:41:24 archlinux sudo[132337]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 19:41:41 archlinux sudo[132409]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 19:50:49 archlinux qs[133006]: PAM _pam_init_handlers: no default config other
+Mar 28 19:50:50 archlinux unix_chkpwd[133008]: password check failed for user (varun)
+Mar 28 19:50:50 archlinux qs[133006]: pam_unix(passwd:auth): authentication failure; logname=varun uid=1000 euid=1000 tty= ruser= rhost=  user=varun
+Mar 28 19:51:14 archlinux qs[133067]: PAM _pam_init_handlers: no default config other
+Mar 28 19:54:35 archlinux systemd[618]: Started foot.
+Mar 28 19:54:35 archlinux systemd[1]: Starting Hostname Service...
+Mar 28 19:54:35 archlinux systemd[1]: Started Hostname Service.
+Mar 28 19:54:35 archlinux sudo[133236]:    varun : a password is required ; TTY=pts/3 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 19:54:38 archlinux sudo[133262]:    varun : a password is required ; TTY=pts/3 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 19:54:40 archlinux sudo[133306]:    varun : a password is required ; TTY=pts/3 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 19:54:40 archlinux systemd[618]: Started app-org.chromium.Chromium-133295.scope.
+Mar 28 19:54:40 archlinux sudo[133421]:    varun : a password is required ; TTY=pts/3 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 19:54:41 archlinux systemd[618]: app-Hyprland-foot-c66022b7.scope: Consumed 1.090s CPU time, 167M memory peak.
+Mar 28 19:55:05 archlinux systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Mar 28 19:55:20 archlinux sudo[133589]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 19:56:20 archlinux NetworkManager[515]: <info>  [1774707980.4130] manager: rfkill: Wi-Fi hardware radio set enabled
+Mar 28 19:56:20 archlinux systemd[1]: Starting Load/Save RF Kill Switch Status...
+Mar 28 19:56:20 archlinux NetworkManager[515]: <info>  [1774707980.4185] audit: op="radio-control" arg="wireless-enabled:on" pid=133639 uid=1000 result="success"
+Mar 28 19:56:20 archlinux NetworkManager[515]: <info>  [1774707980.4194] manager: rfkill: Wi-Fi now enabled by radio killswitch
+Mar 28 19:56:20 archlinux systemd[1]: Started Load/Save RF Kill Switch Status.
+Mar 28 19:56:20 archlinux wpa_supplicant[569]: dbus: fill_dict_with_properties dbus_interface=fi.w1.wpa_supplicant1.Interface.P2PDevice dbus_property=P2PDeviceConfig getter failed
+Mar 28 19:56:20 archlinux NetworkManager[515]: <info>  [1774707980.4348] device (wlp0s20f0u1): supplicant interface state: internal-starting -> disconnected
+Mar 28 19:56:20 archlinux NetworkManager[515]: <info>  [1774707980.4348] device (wlp0s20f0u1): state change: unavailable -> disconnected (reason 'supplicant-available', managed-type: 'full')
+Mar 28 19:56:20 archlinux NetworkManager[515]: <info>  [1774707980.4500] device (wlp0s20f0u1): set-hw-addr: set MAC address to B2:E9:42:09:5B:89 (scanning)
+Mar 28 19:56:20 archlinux NetworkManager[515]: <info>  [1774707980.4661] device (wlp0s20f0u1): supplicant interface state: disconnected -> inactive
+Mar 28 19:56:21 archlinux wpa_supplicant[569]: wlp0s20f0u1: Reject scan trigger since one is already pending
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8759] policy: auto-activating connection 'xyz 3' (6da9a1a8-c08a-4342-b287-4c4678f1bc82)
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8762] device (wlp0s20f0u1): Activation: starting connection 'xyz 3' (6da9a1a8-c08a-4342-b287-4c4678f1bc82)
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8763] device (wlp0s20f0u1): state change: disconnected -> prepare (reason 'none', managed-type: 'full')
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8764] manager: NetworkManager state is now CONNECTING
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8878] device (wlp0s20f0u1): set-hw-addr: reset MAC address to 68:B9:D3:F7:4F:A8 (preserve)
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8909] device (wlp0s20f0u1): state change: prepare -> config (reason 'none', managed-type: 'full')
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8910] device (wlp0s20f0u1): Activation: (wifi) access point 'xyz 3' has security, but secrets are required.
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8910] device (wlp0s20f0u1): state change: config -> need-auth (reason 'none', managed-type: 'full')
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8945] device (wlp0s20f0u1): state change: need-auth -> prepare (reason 'none', managed-type: 'full')
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8945] device (wlp0s20f0u1): state change: prepare -> config (reason 'none', managed-type: 'full')
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8947] device (wlp0s20f0u1): Activation: (wifi) connection 'xyz 3' has security, and secrets exist.  No new secrets needed.
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8947] Config: added 'ssid' value 'xyz'
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8947] Config: added 'scan_ssid' value '1'
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8947] Config: added 'bgscan' value 'simple:30:-65:300'
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8947] Config: added 'key_mgmt' value 'WPA-PSK WPA-PSK-SHA256 FT-PSK SAE FT-SAE'
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8947] Config: added 'auth_alg' value 'OPEN'
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.8947] Config: added 'psk' value '<hidden>'
+Mar 28 19:56:21 archlinux wpa_supplicant[569]: wlp0s20f0u1: SME: Trying to authenticate with be:1a:43:70:d8:3b (SSID='xyz' freq=2462 MHz)
+Mar 28 19:56:21 archlinux NetworkManager[515]: <info>  [1774707981.9363] device (wlp0s20f0u1): supplicant interface state: inactive -> authenticating
+Mar 28 19:56:21 archlinux kernel: wlp0s20f0u1: authenticate with be:1a:43:70:d8:3b (local address=68:b9:d3:f7:4f:a8)
+Mar 28 19:56:21 archlinux kernel: wlp0s20f0u1: send auth to be:1a:43:70:d8:3b (try 1/3)
+Mar 28 19:56:22 archlinux wpa_supplicant[569]: wlp0s20f0u1: SME: Trying to authenticate with be:1a:43:70:d8:3b (SSID='xyz' freq=2462 MHz)
+Mar 28 19:56:22 archlinux kernel: wlp0s20f0u1: authenticate with be:1a:43:70:d8:3b (local address=68:b9:d3:f7:4f:a8)
+Mar 28 19:56:22 archlinux kernel: wlp0s20f0u1: send auth to be:1a:43:70:d8:3b (try 1/3)
+Mar 28 19:56:22 archlinux kernel: wlp0s20f0u1: authenticated
+Mar 28 19:56:22 archlinux wpa_supplicant[569]: wlp0s20f0u1: PMKSA-CACHE-ADDED be:1a:43:70:d8:3b 0
+Mar 28 19:56:22 archlinux wpa_supplicant[569]: wlp0s20f0u1: Trying to associate with be:1a:43:70:d8:3b (SSID='xyz' freq=2462 MHz)
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.0220] device (wlp0s20f0u1): supplicant interface state: authenticating -> associating
+Mar 28 19:56:22 archlinux kernel: wlp0s20f0u1: associate with be:1a:43:70:d8:3b (try 1/3)
+Mar 28 19:56:22 archlinux kernel: wlp0s20f0u1: RX AssocResp from be:1a:43:70:d8:3b (capab=0x411 status=0 aid=2)
+Mar 28 19:56:22 archlinux kernel: usb 1-1: rtl8xxxu_bss_info_changed: HT supported
+Mar 28 19:56:22 archlinux wpa_supplicant[569]: wlp0s20f0u1: Associated with be:1a:43:70:d8:3b
+Mar 28 19:56:22 archlinux kernel: wlp0s20f0u1: associated
+Mar 28 19:56:22 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.0376] device (wlp0s20f0u1): supplicant interface state: associating -> associated
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.0490] device (wlp0s20f0u1): supplicant interface state: associated -> 4way_handshake
+Mar 28 19:56:22 archlinux wpa_supplicant[569]: wlp0s20f0u1: WPA: Key negotiation completed with be:1a:43:70:d8:3b [PTK=CCMP GTK=CCMP]
+Mar 28 19:56:22 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-CONNECTED - Connection to be:1a:43:70:d8:3b completed [id=0 id_str=]
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.0792] device (wlp0s20f0u1): supplicant interface state: 4way_handshake -> completed
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.0793] device (wlp0s20f0u1): Activation: (wifi) Stage 2 of 5 (Device Configure) successful. Connected to wireless network "xyz"
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.0799] device (wlp0s20f0u1): state change: config -> ip-config (reason 'none', managed-type: 'full')
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.0802] dhcp4 (wlp0s20f0u1): activation: beginning transaction (timeout in 45 seconds)
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.1134] dhcp4 (wlp0s20f0u1): state changed new lease, address=10.226.240.226, acd pending
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.2438] dhcp4 (wlp0s20f0u1): state changed new lease, address=10.226.240.226
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.2445] policy: set 'xyz 3' (wlp0s20f0u1) as default for IPv4 routing and DNS
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.2551] device (wlp0s20f0u1): state change: ip-config -> ip-check (reason 'none', managed-type: 'full')
+Mar 28 19:56:22 archlinux systemd[1]: Starting Network Manager Script Dispatcher Service...
+Mar 28 19:56:22 archlinux systemd[1]: Started Network Manager Script Dispatcher Service.
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.2757] device (wlp0s20f0u1): state change: ip-check -> secondaries (reason 'none', managed-type: 'full')
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.2758] device (wlp0s20f0u1): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.2760] manager: NetworkManager state is now CONNECTED_SITE
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.2763] device (wlp0s20f0u1): Activation: successful, device activated.
+Mar 28 19:56:22 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-SIGNAL-CHANGE above=1 signal=-20 noise=9999 txrate=13000
+Mar 28 19:56:22 archlinux NetworkManager[515]: <info>  [1774707982.8290] manager: NetworkManager state is now CONNECTED_GLOBAL
+Mar 28 19:56:25 archlinux systemd[1]: systemd-rfkill.service: Deactivated successfully.
+Mar 28 19:56:32 archlinux systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Mar 28 19:56:36 archlinux systemd[618]: Started google-chrome.
+Mar 28 19:56:36 archlinux systemd[618]: Started app-com.google.Chrome-133766.scope.
+Mar 28 19:57:06 archlinux chrome[133766]: [133766:133796:0328/195706.564145:INFO:chrome/browser/extensions/extension_garbage_collector.cc:188] Garbage collection for extensions on file thread is complete.
+Mar 28 19:58:00 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-BEACON-LOSS
+Mar 28 19:58:46 archlinux xdg-desktop-portal-gtk[786]: Unhandled parent window type 
+Mar 28 19:58:46 archlinux xdg-desktop-portal-gtk[786]: Failed to associate portal window with parent window 
+Mar 28 19:58:46 archlinux systemd[1]: Starting Hostname Service...
+Mar 28 19:58:46 archlinux systemd[1]: Started Hostname Service.
+Mar 28 19:58:50 archlinux xdg-desktop-portal-gtk[786]: Unhandled parent window type 
+Mar 28 19:58:50 archlinux xdg-desktop-portal-gtk[786]: Failed to associate portal window with parent window 
+Mar 28 19:58:54 archlinux systemd[618]: Started firefox.
+Mar 28 19:58:55 archlinux systemd[618]: Started dolphin.
+Mar 28 19:58:57 archlinux kioworker[134994]: QFont::fromString: Invalid description '(empty)'
+Mar 28 19:58:57 archlinux kioworker[134988]: QFont::fromString: Invalid description '(empty)'
+Mar 28 19:58:57 archlinux kioworker[134992]: QFont::fromString: Invalid description '(empty)'
+Mar 28 19:58:57 archlinux kioworker[134996]: QFont::fromString: Invalid description '(empty)'
+Mar 28 19:58:57 archlinux kioworker[134990]: QFont::fromString: Invalid description '(empty)'
+Mar 28 19:59:05 archlinux systemd[618]: Started firefox.
+Mar 28 19:59:08 archlinux systemd[618]: app-Hyprland-foot-4657ae14.scope: Consumed 6.072s CPU time, 1013.5M memory peak.
+Mar 28 19:59:13 archlinux systemd[618]: app-Hyprland-dolphin-66c8b469.scope: Consumed 1.627s CPU time, 184.8M memory peak.
+Mar 28 19:59:20 archlinux systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Mar 28 20:00:38 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-BEACON-LOSS
+Mar 28 20:01:08 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-BEACON-LOSS
+Mar 28 20:02:46 archlinux systemd[618]: Started firefox.
+Mar 28 20:04:33 archlinux systemd[618]: Started foot.
+Mar 28 20:04:34 archlinux systemd[1]: Starting Hostname Service...
+Mar 28 20:04:34 archlinux systemd[1]: Started Hostname Service.
+Mar 28 20:04:34 archlinux sudo[135605]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:04 archlinux systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Mar 28 20:05:08 archlinux sudo[135766]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:13 archlinux sudo[135802]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:14 archlinux sudo[135826]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:15 archlinux sudo[135857]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:17 archlinux sudo[135888]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:17 archlinux sudo[135918]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:17 archlinux sudo[135946]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:18 archlinux sudo[135975]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:18 archlinux sudo[136003]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:19 archlinux sudo[136033]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:20 archlinux sudo[136065]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:20 archlinux sudo[136095]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:21 archlinux sudo[136118]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:22 archlinux sudo[136150]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:34 archlinux sudo[136206]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:36 archlinux sudo[136239]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.0579] agent-manager: agent[ae1107a305563923,:1.426/nmcli-connect/1000]: agent registered
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.0704] device (wlp0s20f0u1): disconnecting for new activation request.
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.0704] device (wlp0s20f0u1): state change: activated -> deactivating (reason 'new-activation', managed-type: 'full')
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.0706] manager: NetworkManager state is now DISCONNECTING
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.0714] audit: op="connection-add-activate" uuid="60316d6e-5c5a-46e0-a613-3378503f4b40" name="Rohan M13 5g." pid=136263 uid=1000 result="success"
+Mar 28 20:05:43 archlinux systemd[1]: Starting Network Manager Script Dispatcher Service...
+Mar 28 20:05:43 archlinux systemd[1]: Started Network Manager Script Dispatcher Service.
+Mar 28 20:05:43 archlinux kernel: wlp0s20f0u1: deauthenticating from be:1a:43:70:d8:3b by local choice (Reason: 3=DEAUTH_LEAVING)
+Mar 28 20:05:43 archlinux wpa_supplicant[569]: nl80211: send_event_marker failed: Source based routing not supported
+Mar 28 20:05:43 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-DISCONNECTED bssid=be:1a:43:70:d8:3b reason=3 locally_generated=1
+Mar 28 20:05:43 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-DSCP-POLICY clear_all
+Mar 28 20:05:43 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-REGDOM-CHANGE init=CORE type=WORLD
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.1822] device (wlp0s20f0u1): supplicant interface state: completed -> disconnected
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.1823] device (wlp0s20f0u1): state change: deactivating -> disconnected (reason 'new-activation', managed-type: 'full')
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.1826] dhcp4 (wlp0s20f0u1): canceled DHCP transaction
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.1826] dhcp4 (wlp0s20f0u1): activation: beginning transaction (timeout in 45 seconds)
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.1826] dhcp4 (wlp0s20f0u1): state changed no lease
+Mar 28 20:05:43 archlinux wpa_supplicant[569]: wlp0s20f0u1: PMKSA-CACHE-REMOVED be:1a:43:70:d8:3b 0
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.1958] device (wlp0s20f0u1): set-hw-addr: set MAC address to BE:D2:80:87:3D:25 (scanning)
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2162] manager: NetworkManager state is now DISCONNECTED
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2165] device (wlp0s20f0u1): Activation: starting connection 'Rohan M13 5g.' (60316d6e-5c5a-46e0-a613-3378503f4b40)
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2174] device (wlp0s20f0u1): state change: disconnected -> prepare (reason 'none', managed-type: 'full')
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2176] manager: NetworkManager state is now CONNECTING
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2375] device (wlp0s20f0u1): set-hw-addr: reset MAC address to 68:B9:D3:F7:4F:A8 (preserve)
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2412] device (wlp0s20f0u1): state change: prepare -> config (reason 'none', managed-type: 'full')
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2414] device (wlp0s20f0u1): Activation: (wifi) access point 'Rohan M13 5g.' has security, but secrets are required.
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2414] device (wlp0s20f0u1): state change: config -> need-auth (reason 'none', managed-type: 'full')
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2423] device (wlp0s20f0u1): supplicant interface state: disconnected -> interface_disabled
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2428] device (wlp0s20f0u1): state change: need-auth -> prepare (reason 'none', managed-type: 'full')
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2429] device (wlp0s20f0u1): state change: prepare -> config (reason 'none', managed-type: 'full')
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2430] device (wlp0s20f0u1): Activation: (wifi) connection 'Rohan M13 5g.' has security, and secrets exist.  No new secrets needed.
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2430] Config: added 'ssid' value 'Rohan M13 5g.'
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2430] Config: added 'scan_ssid' value '1'
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2430] Config: added 'bgscan' value 'simple:30:-70:86400'
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2430] Config: added 'key_mgmt' value 'WPA-PSK WPA-PSK-SHA256 FT-PSK SAE FT-SAE'
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2430] Config: added 'auth_alg' value 'OPEN'
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2430] Config: added 'psk' value '<hidden>'
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2433] device (wlp0s20f0u1): supplicant interface state: interface_disabled -> disconnected
+Mar 28 20:05:43 archlinux wpa_supplicant[569]: wlp0s20f0u1: SME: Trying to authenticate with 52:f0:4f:57:7a:ce (SSID='Rohan M13 5g.' freq=2437 MHz)
+Mar 28 20:05:43 archlinux kernel: wlp0s20f0u1: authenticate with 52:f0:4f:57:7a:ce (local address=68:b9:d3:f7:4f:a8)
+Mar 28 20:05:43 archlinux kernel: wlp0s20f0u1: send auth to 52:f0:4f:57:7a:ce (try 1/3)
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2817] device (wlp0s20f0u1): supplicant interface state: disconnected -> authenticating
+Mar 28 20:05:43 archlinux wpa_supplicant[569]: wlp0s20f0u1: Trying to associate with 52:f0:4f:57:7a:ce (SSID='Rohan M13 5g.' freq=2437 MHz)
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2854] device (wlp0s20f0u1): supplicant interface state: authenticating -> associating
+Mar 28 20:05:43 archlinux kernel: wlp0s20f0u1: authenticated
+Mar 28 20:05:43 archlinux kernel: wlp0s20f0u1: associate with 52:f0:4f:57:7a:ce (try 1/3)
+Mar 28 20:05:43 archlinux kernel: wlp0s20f0u1: RX AssocResp from 52:f0:4f:57:7a:ce (capab=0x411 status=0 aid=1)
+Mar 28 20:05:43 archlinux kernel: usb 1-1: rtl8xxxu_bss_info_changed: HT supported
+Mar 28 20:05:43 archlinux kernel: wlp0s20f0u1: associated
+Mar 28 20:05:43 archlinux wpa_supplicant[569]: wlp0s20f0u1: Associated with 52:f0:4f:57:7a:ce
+Mar 28 20:05:43 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.2992] device (wlp0s20f0u1): supplicant interface state: associating -> associated
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.3061] device (wlp0s20f0u1): supplicant interface state: associated -> 4way_handshake
+Mar 28 20:05:43 archlinux wpa_supplicant[569]: wlp0s20f0u1: WPA: Key negotiation completed with 52:f0:4f:57:7a:ce [PTK=CCMP GTK=CCMP]
+Mar 28 20:05:43 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-CONNECTED - Connection to 52:f0:4f:57:7a:ce completed [id=0 id_str=]
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.3285] device (wlp0s20f0u1): supplicant interface state: 4way_handshake -> completed
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.3285] device (wlp0s20f0u1): Activation: (wifi) Stage 2 of 5 (Device Configure) successful. Connected to wireless network "Rohan M13 5g."
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.3286] device (wlp0s20f0u1): state change: config -> ip-config (reason 'none', managed-type: 'full')
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.3288] dhcp4 (wlp0s20f0u1): activation: beginning transaction (timeout in 45 seconds)
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.3492] dhcp4 (wlp0s20f0u1): state changed new lease, address=192.168.140.226, acd pending
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.4968] dhcp4 (wlp0s20f0u1): state changed new lease, address=192.168.140.226
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.4976] policy: set 'Rohan M13 5g.' (wlp0s20f0u1) as default for IPv4 routing and DNS
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.5057] device (wlp0s20f0u1): state change: ip-config -> ip-check (reason 'none', managed-type: 'full')
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.5072] device (wlp0s20f0u1): state change: ip-check -> secondaries (reason 'none', managed-type: 'full')
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.5073] device (wlp0s20f0u1): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.5075] manager: NetworkManager state is now CONNECTED_SITE
+Mar 28 20:05:43 archlinux NetworkManager[515]: <info>  [1774708543.5078] device (wlp0s20f0u1): Activation: successful, device activated.
+Mar 28 20:05:43 archlinux sudo[136319]:    varun : a password is required ; TTY=pts/2 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:05:43 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-SIGNAL-CHANGE above=1 signal=-28 noise=9999 txrate=58500
+Mar 28 20:05:44 archlinux NetworkManager[515]: <info>  [1774708544.0888] manager: NetworkManager state is now CONNECTED_GLOBAL
+Mar 28 20:05:45 archlinux NetworkManager[515]: <info>  [1774708545.5010] policy: set 'Rohan M13 5g.' (wlp0s20f0u1) as default for IPv6 routing and DNS
+Mar 28 20:05:53 archlinux systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Mar 28 20:07:01 archlinux systemd[618]: Started foot.
+Mar 28 20:07:01 archlinux systemd[1]: Starting Hostname Service...
+Mar 28 20:07:01 archlinux systemd[1]: Started Hostname Service.
+Mar 28 20:07:01 archlinux sudo[136517]:    varun : a password is required ; TTY=pts/4 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:07:03 archlinux sudo[136550]:    varun : a password is required ; TTY=pts/4 ; PWD=/home/varun ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:07:04 archlinux sudo[136589]:    varun : a password is required ; TTY=pts/4 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:07:05 archlinux sudo[136616]:    varun : a password is required ; TTY=pts/4 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:07:09 archlinux sudo[136654]:    varun : a password is required ; TTY=pts/4 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:07:31 archlinux systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Mar 28 20:07:38 archlinux sudo[136714]:    varun : a password is required ; TTY=pts/4 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:08:34 archlinux sudo[136825]:    varun : a password is required ; TTY=pts/4 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:08:38 archlinux sudo[136863]:    varun : a password is required ; TTY=pts/4 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:09:34 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-SIGNAL-CHANGE above=1 signal=-16 noise=9999 txrate=72200
+Mar 28 20:09:35 archlinux wpa_supplicant[569]: wlp0s20f0u1: CTRL-EVENT-SIGNAL-CHANGE above=1 signal=-16 noise=9999 txrate=72200
+Mar 28 20:09:57 archlinux sudo[137898]:    varun : a password is required ; TTY=pts/4 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:10:43 archlinux sudo[138612]:    varun : a password is required ; TTY=pts/4 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:11:27 archlinux sudo[143544]:    varun : a password is required ; TTY=pts/4 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
+Mar 28 20:11:45 archlinux sudo[143595]:    varun : a password is required ; TTY=pts/4 ; PWD=/home/varun/Downloads/varunkushwah-24bce11084 ; USER=root ; COMMAND=/usr/bin/true
